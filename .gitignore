@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+.env*
+.uos-launchpad/
+control-token
+android-device-code
